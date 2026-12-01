@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-11-11",
+ "checkedAt": "2026-12-01",
  "schedule": "매월 1일",
  "sources": [
   {
@@ -11,7 +11,7 @@
    ],
    "status": "확인",
    "hash": "ca09688c4a67372f",
-   "checkedAt": "2026-11-11",
+   "checkedAt": "2026-12-01",
    "changedAt": null
   },
   {
@@ -22,7 +22,7 @@
    ],
    "status": "확인",
    "hash": "32ae310e8ea4b971",
-   "checkedAt": "2026-11-11",
+   "checkedAt": "2026-12-01",
    "changedAt": null
   },
   {
@@ -32,9 +32,9 @@
     "general"
    ],
    "status": "확인",
-   "hash": "ff37f04ff019a377",
-   "checkedAt": "2026-11-11",
-   "changedAt": null
+   "hash": "a24eac889e3dbed4",
+   "checkedAt": "2026-12-01",
+   "changedAt": "2026-12-01"
   },
   {
    "url": "https://www.nepla.ai/law/기부금품의-모집-및-사용에-관한-법률",
@@ -46,7 +46,7 @@
    ],
    "status": "조문 단위 점검",
    "hash": null,
-   "checkedAt": "2026-11-11",
+   "checkedAt": "2026-12-01",
    "changedAt": null
   },
   {
@@ -60,7 +60,7 @@
    ],
    "status": "확인",
    "hash": "4ff72efc0576e41c",
-   "checkedAt": "2026-11-11",
+   "checkedAt": "2026-12-01",
    "changedAt": null
   },
   {
@@ -72,7 +72,7 @@
    ],
    "status": "비교 생략(첫 화면)",
    "hash": null,
-   "checkedAt": "2026-11-11",
+   "checkedAt": "2026-12-01",
    "changedAt": null
   },
   {
@@ -82,9 +82,9 @@
     "disclosure"
    ],
    "status": "확인",
-   "hash": "990291d5ceede665",
-   "checkedAt": "2026-11-11",
-   "changedAt": null
+   "hash": "cfa2269506d3eb0d",
+   "checkedAt": "2026-12-01",
+   "changedAt": "2026-12-01"
   },
   {
    "url": "https://www.grfcpa.com/resource/standards-for-accountability/",
@@ -95,7 +95,7 @@
    ],
    "status": "확인",
    "hash": "5713b1fdf1a6563b",
-   "checkedAt": "2026-11-11",
+   "checkedAt": "2026-12-01",
    "changedAt": null
   },
   {
@@ -106,7 +106,7 @@
    ],
    "status": "비교 생략(첫 화면)",
    "hash": null,
-   "checkedAt": "2026-11-11",
+   "checkedAt": "2026-12-01",
    "changedAt": null
   },
   {
@@ -118,9 +118,9 @@
     "reporting"
    ],
    "status": "확인",
-   "hash": "016175e92d84991c",
-   "checkedAt": "2026-11-11",
-   "changedAt": null
+   "hash": "9084445299bb5cec",
+   "checkedAt": "2026-12-01",
+   "changedAt": "2026-12-01"
   },
   {
    "url": "https://www.nanumkorea.go.kr/dntn/ctgd/cntrIcdt.do",
@@ -130,9 +130,45 @@
    ],
    "status": "확인",
    "hash": "73ced067aef7d09e",
-   "checkedAt": "2026-11-11",
+   "checkedAt": "2026-12-01",
    "changedAt": null
   }
  ],
- "changes": []
+ "changes": [
+  {
+   "date": "2026-12-01",
+   "kind": "근거 자료 변경",
+   "title": "비영리법인 회계 용어 정리",
+   "url": "https://blog.iquest.co.kr/entry/%EB%B9%84%EC%98%81%EB%A6%AC%EB%B2%95%EC%9D%B8-3",
+   "detail": "링크한 안내 페이지의 내용이 바뀌었습니다.",
+   "slugs": [
+    "general"
+   ],
+   "reviewed": false
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "근거 자료 변경",
+   "title": "법제처 유권해석: 모집 및 사용명세 보고서·감사보고서 작성 범위",
+   "url": "https://www.nepla.ai/wiki/복지와-건강/사회복지/-유권해석-기부금품의-모집-사용-및-기부문화-활성화에-관한-법률-제14조-공개의무와-회계감사-등/-법제처-유권해석-모집-및-사용명세-보고서-감사보고서의-작성-범위-및-제출-시기-기부금품의-모집-및-사용에-관한-법률-제14조제3항-등-54gnvyok1n1p",
+   "detail": "링크한 안내 페이지의 내용이 바뀌었습니다.",
+   "slugs": [
+    "disclosure"
+   ],
+   "reviewed": false
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "근거 자료 변경",
+   "title": "찾기쉬운 생활법령정보: 기부금품 모집제도 해설",
+   "url": "https://www.easylaw.go.kr/CSP/FlDownload.laf?flSeq=1768890204551",
+   "detail": "링크한 안내 페이지의 내용이 바뀌었습니다.",
+   "slugs": [
+    "registration",
+    "donor-notice",
+    "reporting"
+   ],
+   "reviewed": false
+  }
+ ]
 }
